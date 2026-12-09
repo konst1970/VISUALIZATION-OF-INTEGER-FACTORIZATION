@@ -107,13 +107,9 @@ Possible extensions include three-dimensional visualization, Rust-based computat
 ## Author
 
 **Kostiantyn Kharchenko, PhD**  
-Associate Professor, Department of System Design  
-Educational and Scientific Institute for Applied System Analysis  
-National Technical University of Ukraine “Igor Sikorsky Kyiv Polytechnic Institute”, Kyiv, Ukraine
 
 - ORCID: https://orcid.org/0000-0002-7334-8038
 - GitHub: https://github.com/konst1970
-- E-mail: kharchenko.kostiantyn@edu.kpi.ua
 
 ## Generative AI disclosure
 
@@ -121,4 +117,7 @@ Generative AI tools, including OpenAI GPT-5.5 and Claude, assisted in software d
 
 ## License
 
-The source code is publicly accessible. A software license has not yet been specified in this repository. Public availability alone does not grant an open-source license; please contact the author regarding reuse until a license is provided.
+## License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
