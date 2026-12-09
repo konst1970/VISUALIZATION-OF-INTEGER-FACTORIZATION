@@ -117,7 +117,5 @@ Generative AI tools, including OpenAI GPT-5.5 and Claude, assisted in software d
 
 ## License
 
-## License
-
 This project is licensed under the MIT License.
 See the [LICENSE](LICENSE) file for details.
